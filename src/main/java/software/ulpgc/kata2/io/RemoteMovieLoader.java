@@ -1,6 +1,6 @@
-package org.example.software.ulpgc.kata2.io;
+package software.ulpgc.kata2.io;
 
-import org.example.software.ulpgc.kata2.model.Movie;
+import software.ulpgc.kata2.model.Movie;
 
 import java.io.*;
 import java.net.URL;
